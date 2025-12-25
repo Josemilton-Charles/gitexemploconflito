@@ -1,0 +1,2 @@
+# gitexemploconflito
+Repositório de teste.
